@@ -48,7 +48,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cadastro | GN</title>
     <!-- CSS -->
-    <link rel="stylesheet" href="stylecadastro.css">
+    <link rel="stylesheet" href="css/stylecadastro.css">
     <!-- Font Awesome -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
 </head>
@@ -61,7 +61,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
             <!-- Logo -->
             <header class="header-logo">
-                <img src="relplogo.png" alt="Logo" class="logo">
+                <img src="img/relplogo.png" alt="Logo" class="logo">
             </header>
 
             <!-- Navegação -->
@@ -147,7 +147,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'POST') {
 
         <!-- Painel Direito (imagem/fundo roxo) -->
         <div class="right-panel">
-            <img src="imagemtela.png" alt="Imagem ilustrativa">
+            <img src="img/imagemtela.png" alt="Imagem ilustrativa">
         </div>
 
     </div>

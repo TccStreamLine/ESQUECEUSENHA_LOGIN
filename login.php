@@ -5,15 +5,15 @@
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="stylelogin.css">
-    <link rel="stylesheet" href="imagem.css">
+    <link rel="stylesheet" href="css/stylelogin.css">
+    <link rel="stylesheet" href="css/imagem.css">
     <title>Tela de login</title>
 </head>
 <body>
     <div class="main-container">
         <div class="left-panel">
             <div class="header-logo">
-                <img class= "logo" src="relplogo.png" alt="Relp! Logo">
+                <img class= "logo" src="img/relplogo.png" alt="Relp! Logo">
             </div>
             <nav class="nav-links">
                 <a href="home.php" class="nav-link">Inicio</a>
@@ -58,7 +58,7 @@
 
         
         <div class="right-panel">
-            <img src=imagemtela.png>
+            <img src=img/imagemtela.png>
             
         </div>
     </div>
